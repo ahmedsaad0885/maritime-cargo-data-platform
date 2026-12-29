@@ -1,0 +1,201 @@
+unlocode,wpi_number,name,country_iso2,country_name,latitude,longitude,harbor_size,container,bulk,tanker,repair_yard,bunkering,supplies,source,license
+AEAUH,48278,Abu Zaby,AE,United Arab Emirates,24.5000,54.3333,Medium,false,false,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+AEJEA,48276,Mina Jabal Ali,AE,United Arab Emirates,25.0167,55.0500,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+ARBUE,13760,Buenos Aires,AR,Argentina,-34.6000,-58.3667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+AUBNE,53490,Brisbane,AU,Australia,-27.4000,153.1515,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+AUFRE,54520,Fremantle,AU,Australia,-32.0500,115.7500,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+AUMEL,54030,Melbourne,AU,Australia,-37.8333,144.9667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+AUNTL,53610,Newcastle,AU,Australia,-32.9167,151.7833,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+AUSYD,53650,Sydney,AU,Australia,-33.8667,151.2000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+BEANR,31250,Antwerpen,BE,Belgium,51.2167,4.4000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+BGVAR,43510,Varna,BG,Bulgaria,43.1833,27.9667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+BRBEL,12490,Belem,BR,Brazil,-1.4500,-48.5000,Medium,false,false,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+BRRIG,13060,Rio Grande,BR,Brazil,-32.0500,-52.0833,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+BRRIO,12920,Rio De Janeiro,BR,Brazil,-22.9000,-43.1667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+BRSSZ,12970,Santos,BR,Brazil,-23.9500,-46.3000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+BRTUB,12855,Tubarao,BR,Brazil,-20.2833,-40.2500,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+CACPT,6545,Canaport (St. John),CA,Canada,45.2000,-65.9833,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+CAHAL,6340,Halifax,CA,Canada,44.6500,-63.5833,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+CAMTR,2235,Montreal,CA,Canada,45.5167,-73.5500,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+CAVAN,18150,Vancouver,CA,Canada,49.2833,-123.1167,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+CIABJ,46000,Abidjan,CI,Cote d'Ivoire,5.2500,-4.0167,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+CLVAP,14500,Bahia De Valparaiso,CL,Chile,-33.0333,-71.6167,Medium,false,false,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+CNDAL,60250,Dalian,CN,China,38.9167,121.6667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+CNQIN,60140,Qingdao Gang,CN,China,36.0333,120.2667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+CNSGH,59970,Shanghai,CN,China,31.2167,121.5000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+CNTXG,60190,Tianjin Xin Gang,CN,China,38.9667,117.8333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+COBAQ,11930,Barranquilla,CO,Colombia,10.9667,-74.7667,Medium,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+COBUN,15370,Buenaventura,CO,Colombia,3.8833,-77.0667,Medium,false,false,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+CUANT,10230,Antilla,CU,Cuba,20.8333,-75.7333,Large,true,true,true,false,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+CUCFG,10540,Cienfuegos,CU,Cuba,22.1500,-80.4500,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+CUGUB,10320,Puerto Guantanamo,CU,Cuba,19.9833,-75.1333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+CUHAV,10100,Bahai De La Habana,CU,Cuba,23.1333,-82.3667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+CUNVT,10150,Nuevitas Bay,CU,Cuba,21.5500,-77.2667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+CUSDT,10270,Bahia De Sagua De Tanamo,CU,Cuba,20.6833,-75.3333,Large,true,true,true,false,false,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+DEBRE,30900,Bremen,DE,Germany,53.1333,8.7667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+DEBRV,30810,Bremerhaven,DE,Germany,53.5333,8.5833,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+DEHAM,30780,Hamburg,DE,Germany,53.5500,9.9333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+DEKEL,28930,Kiel,DE,Germany,54.3167,10.1333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+DERSK,28860,Rostock,DE,Germany,54.1000,12.1333,Large,false,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+DJJIB,47850,Djibouti,DJ,Djibouti,11.6000,43.1333,Small,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+DKCPH,29230,Kobenhavn,DK,Denmark,55.7000,12.6167,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+DZALG,45570,Alger,DZ,Algeria,36.7667,3.0667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+DZORN,45640,Oran,DZ,Algeria,35.7000,-0.6333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+EEMUG,28484,Muuga-Port of Tallin,EE,Estonia,59.5000,24.9667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+EEPLS,28505,Paldiski South Harbor,EE,Estonia,59.3333,24.0811,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+EESLM,28425,Sillamae,EE,Estonia,59.4261,27.7395,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+EETLL,28480,Vanasadam - Port of Tallinn,EE,Estonia,59.4501,24.7667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+EGAIS,48055,Ain Sukhna Terminal,EG,Egypt,29.5833,32.3667,Large,true,true,true,false,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+EGALY,45165,Al Iskandariyh (Alexandria),EG,Egypt,31.1667,29.8333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+EGDAM,45151,Damietta,EG,Egypt,31.4833,31.7500,Large,true,true,true,false,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+EGPSD,45140,Bur Sa'id,EG,Egypt,31.2667,32.3000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+EGSUZ,48040,As Suways,EG,Egypt,29.9667,32.5500,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+ESALG,38310,Algeciras,ES,Spain,36.1333,-5.4333,Small,false,false,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+ESBCN,38550,Barcelona,ES,Spain,41.3500,2.1667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+ESLPA,38170,Las Palmas,ES,Spain,28.1500,-15.4167,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+ESTAR,38540,Tarragona,ES,Spain,41.1000,1.2333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+FIHEL,28190,Helsinki,FI,Finland,60.1667,24.9667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+FIKOK,27560,Kokkola,FI,Finland,63.8500,23.0167,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+FIKTK,28230,Kotka,FI,Finland,60.4667,26.9667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+FIOUL,27520,Oulu,FI,Finland,65.0167,25.4000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+FIPOR,27740,Pori,FI,Finland,61.4833,21.8000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+FRBES,36460,Rade De Brest,FR,France,48.3833,-4.5000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+FRBOD,37190,Bordeaux,FR,France,44.8667,-0.5667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+FRCER,35950,Rade De Cherbourg,FR,France,49.6500,-1.6333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+FRLEH,35840,Port Of Le Havre,FR,France,49.4833,0.1167,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+FRTLN,38870,Toulon,FR,France,43.1000,5.9167,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+FRURO,35850,Port Of Rouen,FR,France,49.4500,1.0667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+GBBAD,34990,Barry,GB,United Kingdom,51.4000,-3.2667,Medium,false,false,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+GBBEL,33770,Belfast,GB,United Kingdom,54.6167,-5.9000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+GBBIF,34630,Barrow In Furness,GB,United Kingdom,54.1167,-3.2333,Medium,false,false,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+GBBLY,31820,Blyth,GB,United Kingdom,55.1167,-1.5000,Medium,false,false,false,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+GBBRS,35070,Bristol,GB,United Kingdom,51.4667,-2.6333,Medium,false,false,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+GBDUN,32170,Dundee,GB,United Kingdom,56.4667,-2.9500,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+GBFXT,31560,Felixstowe,GB,United Kingdom,51.9500,1.3167,Very Small,false,false,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+GBLIV,34690,Liverpool,GB,United Kingdom,53.4167,-3.0000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+GBLON,31470,London,GB,United Kingdom,51.5000,-0.0833,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+GBMNC,34700,Manchester,GB,United Kingdom,53.4833,-2.2667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+GBSOU,35580,Southampton,GB,United Kingdom,50.9000,-1.4000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+GBTEE,31720,Teesport,GB,United Kingdom,54.6500,-1.1333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+GRPIR,42230,Piraievs,GR,Greece,37.9333,23.6500,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+HKHKG,57840,Hong Kong,HK,Hong Kong,22.2667,114.2000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+HRRJK,41010,Rijeka Luka,HR,Croatia,45.3333,14.4333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+HRSPU,41320,Split,HR,Croatia,43.5000,16.4333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+IDCXP,51220,Cilacap,ID,Indonesia,-7.7333,109.0000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+IDJKT,50970,Jakarta,ID,Indonesia,-6.1000,106.8833,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+IDKAS,53045,Kasim Terminal,ID,Indonesia,-1.3000,131.0167,Large,true,true,true,false,false,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+IEFOV,34130,Foynes,IE,Ireland,52.6167,-9.1167,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+INBOM,48840,Mumbai (Bombay),IN,India,18.9667,72.8667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+INCCU,49560,Calcutta,IN,India,22.5500,88.3333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+INKRI,49455,Kattupalli Port,IN,India,13.3069,80.3522,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+INMAA,49450,Chennai (Madras),IN,India,13.1000,80.3000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+INNSA,48845,Jawaharlal Nehru Port (Nhava Shiva),IN,India,18.9500,72.9500,Medium,false,false,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+IRBND,48520,Bandar Abbas,IR,Iran,27.1500,56.2000,Medium,true,true,true,false,true,false,NGA World Port Index Pub 150,public-domain-17-USC-105
+ITBDS,40500,Brindisi,IT,Italy,40.6500,17.9833,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+ITCVV,39810,Civitavecchia,IT,Italy,42.1020,11.7710,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+ITGIT,40115,Gioia Tauro,IT,Italy,38.4440,15.8900,Large,true,true,false,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+ITGOA,39470,Genova,IT,Italy,44.4067,8.8614,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+ITLIV,39590,Livorno,IT,Italy,43.5420,10.2900,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+ITMSN,40100,Messina,IT,Italy,38.2000,15.5667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+ITNAP,39960,Napoli,IT,Italy,40.8330,14.2750,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+ITSIR,40240,Siracusa,IT,Italy,37.0500,15.2833,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+ITSPE,39520,La Spezia,IT,Italy,44.1000,9.8333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+ITTAR,40470,Taranto,IT,Italy,40.4667,17.2000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+ITTRS,40820,Trieste,IT,Italy,45.6510,13.7460,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+ITVCE,40760,Porto Di Lido-Venezia,IT,Italy,45.4167,12.4333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+JPKWS,61385,Kawasaki Ko,JP,Japan,35.5000,139.7667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+JPMKW,61465,Mikawa,JP,Japan,34.7167,137.3000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+JPNGO,61480,Nagoya Ko,JP,Japan,35.0667,136.8667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+JPNGS,62360,Nagasaki,JP,Japan,32.7167,129.8500,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+JPONX,61630,Onomichi-Itozaki,JP,Japan,34.3833,133.1667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+JPOSA,61550,Osaka,JP,Japan,34.6500,135.4333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+JPTYO,61380,Tokyo Ko,JP,Japan,35.6667,139.7500,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+JPUKB,61560,Kobe,JP,Japan,34.6500,135.1833,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+JPWAK,61545,Wakayama-Shimotsu Ko,JP,Japan,34.2000,135.1333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+JPWAM,62120,Wakamatsu Ko,JP,Japan,33.9000,130.8167,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+JPYOK,61390,Yokohama Ko,JP,Japan,35.4500,139.5833,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+KRINC,60320,Inchon,KR,South Korea,37.4667,126.6167,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+KRPUS,60390,Busan,KR,South Korea,35.1000,129.0333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+LBBEY,45030,Bayrut,LB,Lebanon,33.9000,35.5000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+LKCMB,49240,Colombo,LK,Sri Lanka,6.9500,79.8500,Medium,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+LVRIX,28610,Riga,LV,Latvia,56.9500,24.1000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+LYBEN,45280,Banghazi,LY,Libya,32.1167,20.0500,Medium,false,false,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+MAAGA,45802,Agadir,MA,Morocco,30.4333,-9.6333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+MACAS,45793,Casablanca,MA,Morocco,33.6000,-7.6167,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+MAPTM,45753,Tangier-Mediterranean,MA,Morocco,35.9000,-5.5167,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+MYJHB,49982,Johor,MY,Malaysia,1.4333,103.9000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+MYPKG,49930,Port Klang,MY,Malaysia,3.0000,101.4000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+MYTAT,57425,Tapis Marine Terminal A,MY,Malaysia,5.5167,105.0167,Large,true,true,true,true,false,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+MZBEW,46890,Beira,MZ,Mozambique,-19.8333,34.8333,Medium,false,false,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+NGLOS,46130,Lagos,NG,Nigeria,6.4000,3.4000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+NGPEN,46200,Pennington Oil Terminal,NG,Nigeria,4.2500,5.6167,Large,true,true,true,false,false,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+NLAMS,31060,Amsterdam,NL,Netherlands,52.3667,4.9000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+NLRTM,31140,Rotterdam,NL,Netherlands,51.9000,4.4833,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+NOBGO,23160,Bergen,NO,Norway,60.4028,5.2986,Medium,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+NOOSL,23810,Oslo,NO,Norway,59.8981,10.7456,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+NZAKL,55060,Auckland,NZ,New Zealand,-36.8385,174.7716,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+NZWLG,55150,Wellington,NZ,New Zealand,-41.2833,174.7833,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+OMSOH,48257,Port Of Sohar,OM,Oman,24.5167,56.6333,Small,true,true,true,false,false,false,NGA World Port Index Pub 150,public-domain-17-USC-105
+PABLB,15410,Balboa,PA,Panama,8.9500,-79.5667,Medium,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+PAONX,9865,Puerto Colon,PA,Panama,9.3667,-79.8833,Medium,true,false,true,false,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+PHBTG,58320,Batangas City,PH,Philippines,13.7500,121.0500,Medium,false,false,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+PHCEB,58960,Cebu,PH,Philippines,10.3000,123.9000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+PHMNL,58370,Manila,PH,Philippines,14.5833,120.9667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+PLGDN,28710,Gdansk,PL,Poland,54.3500,18.6667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+PLGDY,28740,Gdynia,PL,Poland,54.5333,18.5500,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+PTAVE,37970,Aveiro,PT,Portugal,40.6500,-8.6500,Medium,false,false,false,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+PTFNC,38130,Funchal,PT,Portugal,32.6333,-16.9167,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+PTLIS,37990,Lisboa,PT,Portugal,38.7000,-9.1667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+PTLOS,38010,Lagos,PT,Portugal,37.1000,-8.6167,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+RUARH,62800,Arkhangels'k,RU,Russia,64.5297,40.5217,Medium,false,false,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+RULED,28370,Sankt-Peterburg,RU,Russia,59.9333,30.3000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+RUMMK,62950,Murmansk,RU,Russia,68.9833,33.0500,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+RUNVS,44200,Novorossiysk,RU,Russia,44.7167,37.7833,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+RUVVO,60610,Vladivostok,RU,Russia,43.1089,131.8883,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+SEGOT,24020,Goteborg,SE,Sweden,57.7097,11.9547,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+SEMMA,24210,Malmo,SE,Sweden,55.6233,12.9847,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+SESTO,25380,Stockholm,SE,Sweden,59.3333,18.0500,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+SGJUR,50017,Jurong Island,SG,Singapore,1.2833,103.7333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+SGKEP,50000,Keppel - (East Singapore),SG,Singapore,1.2833,103.8500,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+SHSHN,46690,Jamestown,SH,Saint Helena,-15.9167,-5.7167,Large,true,true,true,true,false,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+SOMGQ,47160,Muqdisho,SO,Somalia,2.0333,45.3500,Large,true,true,true,false,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+SYBAN,45005,Baniyas,SY,Syria,35.1883,35.9433,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+THBKK,57450,Bangkok,TH,Thailand,13.7500,100.5000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+TRIST,43420,Istanbul,TR,Turkiye,41.0167,28.9667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+TRIZM,44750,Izmir,TR,Turkiye,38.4547,27.1464,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+TRSSX,44450,Samsun,TR,Turkiye,41.3000,36.3500,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+TWKEL,57890,Chi-Lung,TW,Taiwan,25.1333,121.7667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+TWKHH,57920,Kao-Hsiung,TW,Taiwan,22.6167,120.2500,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+TWTPE,57935,Tan-Shui,TW,Taiwan,25.1833,121.4000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+TWTXG,57955,Tai-Chung Kang,TW,Taiwan,24.3000,120.5000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+UAILK,43645,Illichivsk,UA,Ukraine,46.3000,30.6500,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+UAODS,43650,Odesa,UA,Ukraine,46.4833,30.7333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+UASVP,43760,Sevastopol,UA,Ukraine,44.6167,33.5333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+USBAL,8210,Baltimore,US,United States,39.2667,-76.5833,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+USBAY,7790,Bayonne,US,United States,40.6833,-74.1000,Medium,false,false,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+USBOS,7250,Boston,US,United States,42.3500,-71.0500,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+USBOY,7630,Brooklyn,US,United States,40.6667,-74.0167,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+USBPT,9140,Beaumont,US,United States,30.0833,-94.0833,Medium,false,false,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+USBUF,3430,Buffalo,US,United States,42.8833,-78.8833,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+USCHT,8080,Chester,US,United States,39.8500,-75.3500,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+USCLE,3490,Cleveland,US,United States,41.5000,-81.7167,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+USDET,3620,Detroit,US,United States,42.3333,-83.0333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+USGLS,9150,Galveston,US,United States,29.3167,-94.7833,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+USHOU,9240,Houston,US,United States,29.7500,-95.2833,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+USLAX,16080,Los Angeles,US,United States,33.7500,-118.2500,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+USLO9,8980,Loop Terminal,US,United States,28.8833,-90.0167,Large,true,true,true,true,false,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+USMOB,8770,Mobile,US,United States,30.6833,-88.1167,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+USMSY,8860,New Orleans,US,United States,29.9500,-90.0500,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+USNYC,7640,New York City,US,United States,40.7000,-74.0167,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+USOAK,16340,Oakland,US,United States,37.8167,-122.3333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+USORF,8280,Norfolk,US,United States,36.8500,-76.3000,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+USPDX,16940,Portland,US,United States,45.5167,-122.6667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+USPHL,8110,Philadelphia,US,United States,39.9500,-75.1333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+USPWT,17430,Bremerton,US,United States,47.5667,-122.6500,Medium,false,false,false,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+USSEA,17730,Seattle,US,United States,47.6000,-122.3333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+USSFO,16300,San Francisco,US,United States,37.8167,-122.4167,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+VEPCZ,12185,Puerto La Cruz,VE,Venezuela,10.2500,-64.6333,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+YEADE,48190,Aden,YE,Yemen,12.7833,44.9500,Medium,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+YERAI,48155,Ras Isa Marine Terminal,YE,Yemen,15.1333,42.6000,Large,true,true,true,false,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+ZACPT,46770,Cape Town,ZA,South Africa,-33.9167,18.4167,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105
+ZADUR,46850,Durban,ZA,South Africa,-29.8667,31.0667,Large,true,true,true,true,true,true,NGA World Port Index Pub 150,public-domain-17-USC-105

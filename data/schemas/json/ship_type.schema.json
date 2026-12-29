@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ship_type.schema.json",
+  "title": "Ship type",
+  "description": "Synthetic ship type limits.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "ship_type",
+    "capacity_tonnes",
+    "fuel_capacity_t",
+    "water_capacity_t",
+    "food_capacity_t",
+    "speed_kn"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "ship_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "capacity_tonnes": {
+      "type": "number"
+    },
+    "fuel_capacity_t": {
+      "type": "number"
+    },
+    "water_capacity_t": {
+      "type": "number"
+    },
+    "food_capacity_t": {
+      "type": "number"
+    },
+    "speed_kn": {
+      "type": "number"
+    }
+  }
+}

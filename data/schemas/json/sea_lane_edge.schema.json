@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "sea_lane_edge.schema.json",
+  "title": "Sea-lane edge",
+  "description": "Undirected marnet edge with distance in nautical miles.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "from_node",
+    "to_node",
+    "distance_nm",
+    "chokepoint"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "from_node": {
+      "type": "string",
+      "minLength": 1
+    },
+    "to_node": {
+      "type": "string",
+      "minLength": 1
+    },
+    "distance_nm": {
+      "type": "number"
+    },
+    "chokepoint": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

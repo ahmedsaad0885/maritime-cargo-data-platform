@@ -1,0 +1,44 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+dev-lake-plan.txt
+dev-lake-plan.json
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Real environment values stay local, except the committed dev lake names
+# (no secrets) in infra/envs/dev/terraform.tfvars and backend.hcl.
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+!infra/envs/dev/terraform.tfvars
+backend.hcl
+!infra/envs/dev/backend.hcl
+*.auto.tfvars
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Generated synthetic output. Regenerate with make dataset.
+data/generated/
+
+# Downloaded World Port Index CSV. The curated ports file is committed.
+data/reference/raw/
+
+# Editors
+.idea/
+.vscode/

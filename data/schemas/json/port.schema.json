@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "port.schema.json",
+  "title": "Port",
+  "description": "Curated World Port Index port.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "unlocode",
+    "name",
+    "country_iso2",
+    "latitude",
+    "longitude",
+    "container",
+    "bulk",
+    "tanker",
+    "repair_yard",
+    "bunkering",
+    "supplies"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "unlocode": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}[A-Z0-9]{3}$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "country_iso2": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "latitude": {
+      "type": "string",
+      "pattern": "^-?[0-9]{1,2}\\.[0-9]{4}$"
+    },
+    "longitude": {
+      "type": "string",
+      "pattern": "^-?[0-9]{1,3}\\.[0-9]{4,5}$"
+    },
+    "container": {
+      "type": "boolean"
+    },
+    "bulk": {
+      "type": "boolean"
+    },
+    "tanker": {
+      "type": "boolean"
+    },
+    "repair_yard": {
+      "type": "boolean"
+    },
+    "bunkering": {
+      "type": "boolean"
+    },
+    "supplies": {
+      "type": "boolean"
+    }
+  }
+}

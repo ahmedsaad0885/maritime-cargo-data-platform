@@ -1,0 +1,10 @@
+rule_id,rule_type,port_country,flag_country,cargo_origin,valid_from,valid_to,simplified_model,source_note
+US-FLAG-IR,flag_ban,US,IR,,2020-01-01,,true,"Simplified teaching model inspired by US sanctions programs that restrict Iranian-linked shipping. An Iranian-flagged ship cannot dock at a US port in this model. Not legal advice."
+US-ORIGIN-IR,cargo_origin_ban,US,,IR,2020-01-01,,true,"Simplified teaching model. Cargo whose origin is Iran is refused at a US port. Not legal advice."
+US-FLAG-KP,flag_ban,US,KP,,2020-01-01,,true,"Simplified teaching model inspired by restrictions on North Korean shipping. Not legal advice."
+US-ORIGIN-KP,cargo_origin_ban,US,,KP,2020-01-01,,true,"Simplified teaching model. Cargo whose origin is North Korea is refused at a US port. Not legal advice."
+US-FLAG-SY,flag_ban,US,SY,,2020-01-01,,true,"Simplified teaching model inspired by Syria sanctions programs. Not legal advice."
+US-FLAG-CU,flag_ban,US,CU,,2020-01-01,,true,"Simplified teaching model inspired by Cuba sanctions programs. Not legal advice."
+GB-FLAG-IR,flag_ban,GB,IR,,2020-01-01,,true,"Simplified teaching model. An Iranian-flagged ship cannot dock at a UK port in this model. Not legal advice."
+EU-FLAG-KP,flag_ban,NL,KP,,2020-01-01,,true,"Simplified teaching model using the Netherlands as a stand-in EU port state. Not legal advice."
+CUSTOM-EXAMPLE,flag_ban,SG,ZZ,,2026-01-01,2026-01-02,true,"Placeholder custom rule with a fictional flag ZZ, valid for one day, so custom rules can be tested. Not a real sanctions listing."

@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "voyage_event.schema.json",
+  "title": "Voyage event",
+  "description": "Departure, refusal, diversion, or cleaning.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "event_id",
+    "event_type",
+    "occurred_at",
+    "ship_id",
+    "voyage_id",
+    "port_unlocode",
+    "reason",
+    "alternate_unlocode"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "event_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "event_type": {
+      "type": "string",
+      "enum": [
+        "departed",
+        "port_refused",
+        "diverted",
+        "cleaning"
+      ]
+    },
+    "occurred_at": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+    },
+    "ship_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "voyage_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "port_unlocode": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "alternate_unlocode": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

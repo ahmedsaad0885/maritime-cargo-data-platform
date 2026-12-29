@@ -1,0 +1,197 @@
+wpi_name,iso2,iso_name
+Albania,AL,Albania
+Algeria,DZ,Algeria
+American Samoa,AS,American Samoa
+Angola,AO,Angola
+Antarctica,AQ,Antarctica
+Antigua and Barbuda,AG,Antigua and Barbuda
+Argentina,AR,Argentina
+Aruba,AW,Aruba
+Australia,AU,Australia
+Bahrain,BH,Bahrain
+Bangladesh,BD,Bangladesh
+Barbados,BB,Barbados
+Belgium,BE,Belgium
+Belize,BZ,Belize
+Benin,BJ,Benin
+Bermuda,BM,Bermuda
+Bosnia and Herzegovina,BA,Bosnia and Herzegovina
+Brazil,BR,Brazil
+British Indian Ocean Territory,IO,British Indian Ocean Territory
+British Virgin Islands,VG,British Virgin Islands
+Brunei,BN,Brunei Darussalam
+Bulgaria,BG,Bulgaria
+Burma,MM,Myanmar
+Cabo Verde,CV,Cabo Verde
+Cambodia,KH,Cambodia
+Cameroon,CM,Cameroon
+Canada,CA,Canada
+Caribbean Netherlands,BQ,Bonaire Sint Eustatius and Saba
+Cayman Islands,KY,Cayman Islands
+Chile,CL,Chile
+China,CN,China
+Christmas Island,CX,Christmas Island
+Colombia,CO,Colombia
+Comoros,KM,Comoros
+Congo (Brazzaville),CG,Congo
+Congo (Kinshasa),CD,Congo Democratic Republic
+Cook Islands,CK,Cook Islands
+Costa Rica,CR,Costa Rica
+Cote D'Ivoire,CI,Cote d'Ivoire
+Croatia,HR,Croatia
+Cuba,CU,Cuba
+Curacao,CW,Curacao
+Cyprus,CY,Cyprus
+Denmark,DK,Denmark
+Djibouti,DJ,Djibouti
+Dominica,DM,Dominica
+Dominican Republic,DO,Dominican Republic
+Ecuador,EC,Ecuador
+Egypt,EG,Egypt
+El Salvador,SV,El Salvador
+Equatorial Guinea,GQ,Equatorial Guinea
+Eritrea,ER,Eritrea
+Estonia,EE,Estonia
+Falkland Islands (Islas Malvinas),FK,Falkland Islands
+Faroe Islands,FO,Faroe Islands
+Federated States of Micronesia,FM,Micronesia
+Fiji,FJ,Fiji
+Finland,FI,Finland
+France,FR,France
+French Guiana,GF,French Guiana
+French Polynesia,PF,French Polynesia
+Gabon,GA,Gabon
+Georgia,GE,Georgia
+Germany,DE,Germany
+Ghana,GH,Ghana
+Gibraltar,GI,Gibraltar
+Greece,GR,Greece
+Greenland,GL,Greenland
+Grenada,GD,Grenada
+Guadeloupe,GP,Guadeloupe
+Guam,GU,Guam
+Guatemala,GT,Guatemala
+Guernsey,GG,Guernsey
+Guinea,GN,Guinea
+Guinea-Bissau,GW,Guinea-Bissau
+Guyana,GY,Guyana
+Haiti,HT,Haiti
+Honduras,HN,Honduras
+Hong Kong,HK,Hong Kong
+Iceland,IS,Iceland
+India,IN,India
+Indonesia,ID,Indonesia
+Iran,IR,Iran
+Iraq,IQ,Iraq
+Ireland,IE,Ireland
+Isle of Man,IM,Isle of Man
+Israel,IL,Israel
+Italy,IT,Italy
+Jamaica,JM,Jamaica
+Japan,JP,Japan
+Jersey,JE,Jersey
+Johnson Atoll,UM,United States Minor Outlying Islands
+Jordan,JO,Jordan
+Kenya,KE,Kenya
+Kiribati,KI,Kiribati
+Kuwait,KW,Kuwait
+Latvia,LV,Latvia
+Lebanon,LB,Lebanon
+Liberia,LR,Liberia
+Libya,LY,Libya
+Lithuania,LT,Lithuania
+Macau,MO,Macao
+Madagascar,MG,Madagascar
+Malaysia,MY,Malaysia
+Maldives,MV,Maldives
+Malta,MT,Malta
+Marshall Islands,MH,Marshall Islands
+Martinique,MQ,Martinique
+Mauritania,MR,Mauritania
+Mauritius,MU,Mauritius
+Mexico,MX,Mexico
+Midway Islands,UM,United States Minor Outlying Islands
+Monaco,MC,Monaco
+Montenegro,ME,Montenegro
+Morocco,MA,Morocco
+Mozambique,MZ,Mozambique
+Namibia,NA,Namibia
+Nauru,NR,Nauru
+Netherlands,NL,Netherlands
+New Caledonia,NC,New Caledonia
+New Zealand,NZ,New Zealand
+Nicaragua,NI,Nicaragua
+Nigeria,NG,Nigeria
+Niue,NU,Niue
+Norfolk Island,NF,Norfolk Island
+North Korea,KP,North Korea
+Northern Mariana Islands,MP,Northern Mariana Islands
+Norway,NO,Norway
+Oman,OM,Oman
+Pakistan,PK,Pakistan
+Palau,PW,Palau
+Panama,PA,Panama
+Papua New Guinea,PG,Papua New Guinea
+Paraguay,PY,Paraguay
+Peru,PE,Peru
+Philippines,PH,Philippines
+Poland,PL,Poland
+Portugal,PT,Portugal
+Puerto Rico,PR,Puerto Rico
+Qatar,QA,Qatar
+Reunion,RE,Reunion
+Romania,RO,Romania
+Russia,RU,Russia
+Saint Helena Ascension and Tristan da Cunha,SH,Saint Helena
+"Saint Helena, Ascension, and Tristan da Cunha",SH,Saint Helena
+Saint Kitts and Nevis,KN,Saint Kitts and Nevis
+Saint Lucia,LC,Saint Lucia
+Saint Pierre and Miquelon,PM,Saint Pierre and Miquelon
+Saint Vincent and the Grenadines (Windward Islands),VC,Saint Vincent and the Grenadines
+Samoa,WS,Samoa
+Sao Tome and Principe,ST,Sao Tome and Principe
+Saudi Arabia,SA,Saudi Arabia
+Senegal,SN,Senegal
+Seychelles,SC,Seychelles
+Sierra Leone,SL,Sierra Leone
+Singapore,SG,Singapore
+Sint Maarten,SX,Sint Maarten
+Slovenia,SI,Slovenia
+Solomon Islands,SB,Solomon Islands
+Somalia,SO,Somalia
+South Africa,ZA,South Africa
+South Georgia and South Sandwich Islands,GS,South Georgia and the South Sandwich Islands
+South Korea,KR,South Korea
+Spain,ES,Spain
+Sri Lanka,LK,Sri Lanka
+Sudan,SD,Sudan
+Suriname,SR,Suriname
+Svalbard,SJ,Svalbard and Jan Mayen
+Sweden,SE,Sweden
+Syria,SY,Syria
+Taiwan,TW,Taiwan
+Tanzania,TZ,Tanzania
+Thailand,TH,Thailand
+The Bahamas,BS,Bahamas
+The Gambia,GM,Gambia
+Timor-Leste,TL,Timor-Leste
+Togo,TG,Togo
+Tonga,TO,Tonga
+Trinidad and Tobago,TT,Trinidad and Tobago
+Tunisia,TN,Tunisia
+Turkey,TR,Turkiye
+Turks and Caicos Islands,TC,Turks and Caicos Islands
+Tuvalu,TV,Tuvalu
+U.S. Virgin Islands,VI,U.S. Virgin Islands
+Ukraine,UA,Ukraine
+United Arab Emirates,AE,United Arab Emirates
+United Kingdom,GB,United Kingdom
+United States,US,United States
+Uruguay,UY,Uruguay
+Vanuatu,VU,Vanuatu
+Venezuela,VE,Venezuela
+Vietnam,VN,Vietnam
+Wake Island,UM,United States Minor Outlying Islands
+Wallis and Futuna,WF,Wallis and Futuna
+Western Sahara,EH,Western Sahara
+Yemen,YE,Yemen

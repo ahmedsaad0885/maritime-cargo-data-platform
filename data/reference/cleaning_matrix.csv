@@ -1,0 +1,21 @@
+from_cargo,to_cargo,cleaning_days,notes
+iron_ore,iron_ore,0,Same cargo. No hold wash.
+iron_ore,coal,1,Sweep and wash.
+iron_ore,grain,3,Ore residue is not accepted in a grain hold.
+iron_ore,sugar,3,Ore residue is not accepted in a sugar hold.
+coal,iron_ore,1,Sweep.
+coal,coal,0,Same cargo.
+coal,grain,4,Coal dust must be removed before grain.
+coal,sugar,4,Coal dust must be removed before sugar.
+grain,iron_ore,1,Sweep.
+grain,coal,1,Sweep.
+grain,grain,0,Same cargo.
+grain,sugar,2,Wash between food cargoes.
+sugar,iron_ore,2,Wash.
+sugar,coal,2,Wash.
+sugar,grain,10,Sugar to grain takes 10 days in this teaching model.
+sugar,sugar,0,Same cargo.
+containers,containers,0,Boxes. No bulk hold clean.
+crude,crude,0,Same cargo.
+products,products,0,Same cargo.
+refrigerated_food,refrigerated_food,1,Reefer wash and temperature check.

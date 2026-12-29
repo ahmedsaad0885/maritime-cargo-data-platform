@@ -1,0 +1,17 @@
+{
+  "comment": "Pending Ahmed's decision. These values are placeholders, not locked-in production choices.",
+  "pending_ahmed_decision": true,
+  "table_format": "iceberg",
+  "table_format_options": ["iceberg", "parquet"],
+  "sabotage_auth": "cognito",
+  "sabotage_auth_options": ["cognito"],
+  "sanctions_realism": "simplified_model",
+  "sanctions_realism_options": ["simplified_model", "custom_rules"],
+  "scale_presets_locked": false,
+  "notes": {
+    "table_format": "Phase 2 silver jobs default to Apache Iceberg. Parquet remains an option until Ahmed confirms.",
+    "sabotage_auth": "The later showcase map sabotage button defaults to Amazon Cognito. Not built in Phase 1.",
+    "sanctions_realism": "Phase 1 uses a simplified, effective-dated teaching model. It is not legal advice.",
+    "scale_presets": "small, medium, and mega stay configurable. Mega is about 5000 ships, about 200 ports, and 2 years, and is not confirmed."
+  }
+}
