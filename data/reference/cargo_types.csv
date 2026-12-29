@@ -1,0 +1,9 @@
+cargo_type,family,density_t_per_m3,requires_reefer,notes
+iron_ore,dry_bulk,2.50,false,Heavy dry bulk.
+coal,dry_bulk,0.85,false,Dry bulk.
+grain,dry_bulk,0.75,false,Needs a clean hold after sugar or coal.
+sugar,dry_bulk,0.80,false,Leaves residue. Cleaning to grain is 10 days in this model.
+containers,container,0.40,false,Containerised general cargo.
+crude,liquid_bulk,0.85,false,Crude oil.
+products,liquid_bulk,0.80,false,Refined petroleum products.
+refrigerated_food,reefer,0.50,true,Perishable food. Spoils if the reefer plant fails.

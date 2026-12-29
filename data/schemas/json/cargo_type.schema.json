@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cargo_type.schema.json",
+  "title": "Cargo type",
+  "description": "Cargo family used by the generator.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "cargo_type",
+    "family",
+    "requires_reefer"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "cargo_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "family": {
+      "type": "string",
+      "minLength": 1
+    },
+    "requires_reefer": {
+      "type": "boolean"
+    }
+  }
+}

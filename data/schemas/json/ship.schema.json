@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ship.schema.json",
+  "title": "Ship",
+  "description": "Synthetic ship. Not a real hull.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "ship_id",
+    "name",
+    "ship_type",
+    "flag_country",
+    "capacity_tonnes",
+    "home_port",
+    "cargo_type",
+    "cargo_origin"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "ship_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ship_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "flag_country": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "capacity_tonnes": {
+      "type": "number"
+    },
+    "home_port": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cargo_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cargo_origin": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+ship_type,capacity_tonnes,fuel_capacity_t,water_capacity_t,food_capacity_t,fuel_burn_t_per_day,water_use_t_per_day,food_use_t_per_day,speed_kn,notes
+bulk,80000,1800,250,40,35,4,0.8,13,Dry bulk carrier. Grain, coal, ore, sugar.
+container,60000,2500,300,45,55,5,0.9,18,Cellular container ship. TEU cargo only.
+crude_tanker,150000,3200,280,40,50,4,0.7,14,Crude oil tanker. Crude only.
+product_tanker,50000,1600,220,35,32,3.5,0.7,14,Clean or dirty petroleum products.
+reefer,12000,900,180,50,28,4,1.2,16,Refrigerated cargo. Needs more food and careful hold cleaning.

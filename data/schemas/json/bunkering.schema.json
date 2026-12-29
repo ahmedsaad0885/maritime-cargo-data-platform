@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "bunkering.schema.json",
+  "title": "Bunkering",
+  "description": "Fuel, water, and food taken in port.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "bunker_id",
+    "occurred_at",
+    "ship_id",
+    "port_unlocode",
+    "fuel_t",
+    "water_t",
+    "food_t"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "bunker_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "occurred_at": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+    },
+    "ship_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "port_unlocode": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fuel_t": {
+      "type": "number"
+    },
+    "water_t": {
+      "type": "number"
+    },
+    "food_t": {
+      "type": "number"
+    }
+  }
+}

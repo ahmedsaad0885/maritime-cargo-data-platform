@@ -1,0 +1,834 @@
+{
+  "raw_ports": {
+    "description": "Curated World Port Index ports. Uncompressed newline-delimited JSON. Not partitioned.",
+    "prefix": "raw/reference/ports/",
+    "projection": null,
+    "partition_keys": [],
+    "columns": [
+      {
+        "name": "schema_version",
+        "type": "int",
+        "comment": "Curated World Port Index port. Field schema_version."
+      },
+      {
+        "name": "unlocode",
+        "type": "string",
+        "comment": "Curated World Port Index port. Field unlocode."
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "comment": "Curated World Port Index port. Field name."
+      },
+      {
+        "name": "country_iso2",
+        "type": "string",
+        "comment": "Curated World Port Index port. Field country_iso2."
+      },
+      {
+        "name": "latitude",
+        "type": "string",
+        "comment": "Curated World Port Index port. Field latitude."
+      },
+      {
+        "name": "longitude",
+        "type": "string",
+        "comment": "Curated World Port Index port. Field longitude."
+      },
+      {
+        "name": "container",
+        "type": "boolean",
+        "comment": "Curated World Port Index port. Field container."
+      },
+      {
+        "name": "bulk",
+        "type": "boolean",
+        "comment": "Curated World Port Index port. Field bulk."
+      },
+      {
+        "name": "tanker",
+        "type": "boolean",
+        "comment": "Curated World Port Index port. Field tanker."
+      },
+      {
+        "name": "repair_yard",
+        "type": "boolean",
+        "comment": "Curated World Port Index port. Field repair_yard."
+      },
+      {
+        "name": "bunkering",
+        "type": "boolean",
+        "comment": "Curated World Port Index port. Field bunkering."
+      },
+      {
+        "name": "supplies",
+        "type": "boolean",
+        "comment": "Curated World Port Index port. Field supplies."
+      }
+    ]
+  },
+  "raw_countries": {
+    "description": "ISO countries used by the teaching model. Uncompressed newline-delimited JSON. Not partitioned.",
+    "prefix": "raw/reference/countries/",
+    "projection": null,
+    "partition_keys": [],
+    "columns": [
+      {
+        "name": "schema_version",
+        "type": "int",
+        "comment": "ISO country used by the teaching model. Field schema_version."
+      },
+      {
+        "name": "country_iso2",
+        "type": "string",
+        "comment": "ISO country used by the teaching model. Field country_iso2."
+      },
+      {
+        "name": "country_name",
+        "type": "string",
+        "comment": "ISO country used by the teaching model. Field country_name."
+      }
+    ]
+  },
+  "raw_country_rules": {
+    "description": "Effective-dated flag and cargo-origin bans. Simplified model, not legal advice. Uncompressed newline-delimited JSON. Not partitioned.",
+    "prefix": "raw/reference/country_rules/",
+    "projection": null,
+    "partition_keys": [],
+    "columns": [
+      {
+        "name": "schema_version",
+        "type": "int",
+        "comment": "Effective-dated flag or cargo-origin ban. Simplified model, not legal advice. Field schema_version."
+      },
+      {
+        "name": "rule_id",
+        "type": "string",
+        "comment": "Effective-dated flag or cargo-origin ban. Simplified model, not legal advice. Field rule_id."
+      },
+      {
+        "name": "rule_type",
+        "type": "string",
+        "comment": "Effective-dated flag or cargo-origin ban. Simplified model, not legal advice. Field rule_type."
+      },
+      {
+        "name": "port_country",
+        "type": "string",
+        "comment": "Effective-dated flag or cargo-origin ban. Simplified model, not legal advice. Field port_country."
+      },
+      {
+        "name": "flag_country",
+        "type": "string",
+        "comment": "Effective-dated flag or cargo-origin ban. Simplified model, not legal advice. Field flag_country."
+      },
+      {
+        "name": "cargo_origin",
+        "type": "string",
+        "comment": "Effective-dated flag or cargo-origin ban. Simplified model, not legal advice. Field cargo_origin."
+      },
+      {
+        "name": "valid_from",
+        "type": "string",
+        "comment": "Effective-dated flag or cargo-origin ban. Simplified model, not legal advice. Field valid_from."
+      },
+      {
+        "name": "valid_to",
+        "type": "string",
+        "comment": "Effective-dated flag or cargo-origin ban. Simplified model, not legal advice. Field valid_to."
+      },
+      {
+        "name": "simplified_model",
+        "type": "boolean",
+        "comment": "Effective-dated flag or cargo-origin ban. Simplified model, not legal advice. Field simplified_model."
+      },
+      {
+        "name": "source_note",
+        "type": "string",
+        "comment": "Effective-dated flag or cargo-origin ban. Simplified model, not legal advice. Field source_note."
+      }
+    ]
+  },
+  "raw_ship_types": {
+    "description": "Synthetic ship type limits. Uncompressed newline-delimited JSON. Not partitioned.",
+    "prefix": "raw/reference/ship_types/",
+    "projection": null,
+    "partition_keys": [],
+    "columns": [
+      {
+        "name": "schema_version",
+        "type": "int",
+        "comment": "Synthetic ship type limits. Field schema_version."
+      },
+      {
+        "name": "ship_type",
+        "type": "string",
+        "comment": "Synthetic ship type limits. Field ship_type."
+      },
+      {
+        "name": "capacity_tonnes",
+        "type": "double",
+        "comment": "Synthetic ship type limits. Field capacity_tonnes."
+      },
+      {
+        "name": "fuel_capacity_t",
+        "type": "double",
+        "comment": "Synthetic ship type limits. Field fuel_capacity_t."
+      },
+      {
+        "name": "water_capacity_t",
+        "type": "double",
+        "comment": "Synthetic ship type limits. Field water_capacity_t."
+      },
+      {
+        "name": "food_capacity_t",
+        "type": "double",
+        "comment": "Synthetic ship type limits. Field food_capacity_t."
+      },
+      {
+        "name": "speed_kn",
+        "type": "double",
+        "comment": "Synthetic ship type limits. Field speed_kn."
+      }
+    ]
+  },
+  "raw_cargo_types": {
+    "description": "Cargo families used by the generator. Uncompressed newline-delimited JSON. Not partitioned.",
+    "prefix": "raw/reference/cargo_types/",
+    "projection": null,
+    "partition_keys": [],
+    "columns": [
+      {
+        "name": "schema_version",
+        "type": "int",
+        "comment": "Cargo family used by the generator. Field schema_version."
+      },
+      {
+        "name": "cargo_type",
+        "type": "string",
+        "comment": "Cargo family used by the generator. Field cargo_type."
+      },
+      {
+        "name": "family",
+        "type": "string",
+        "comment": "Cargo family used by the generator. Field family."
+      },
+      {
+        "name": "requires_reefer",
+        "type": "boolean",
+        "comment": "Cargo family used by the generator. Field requires_reefer."
+      }
+    ]
+  },
+  "raw_ships": {
+    "description": "Synthetic ships. Not real hulls. Uncompressed newline-delimited JSON. Not partitioned.",
+    "prefix": "raw/reference/ships/",
+    "projection": null,
+    "partition_keys": [],
+    "columns": [
+      {
+        "name": "schema_version",
+        "type": "int",
+        "comment": "Synthetic ship. Not a real hull. Field schema_version."
+      },
+      {
+        "name": "ship_id",
+        "type": "string",
+        "comment": "Synthetic ship. Not a real hull. Field ship_id."
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "comment": "Synthetic ship. Not a real hull. Field name."
+      },
+      {
+        "name": "ship_type",
+        "type": "string",
+        "comment": "Synthetic ship. Not a real hull. Field ship_type."
+      },
+      {
+        "name": "flag_country",
+        "type": "string",
+        "comment": "Synthetic ship. Not a real hull. Field flag_country."
+      },
+      {
+        "name": "capacity_tonnes",
+        "type": "double",
+        "comment": "Synthetic ship. Not a real hull. Field capacity_tonnes."
+      },
+      {
+        "name": "home_port",
+        "type": "string",
+        "comment": "Synthetic ship. Not a real hull. Field home_port."
+      },
+      {
+        "name": "cargo_type",
+        "type": "string",
+        "comment": "Synthetic ship. Not a real hull. Field cargo_type."
+      },
+      {
+        "name": "cargo_origin",
+        "type": "string",
+        "comment": "Synthetic ship. Not a real hull. Field cargo_origin."
+      }
+    ]
+  },
+  "raw_sea_lane_nodes": {
+    "description": "Sea-lane graph nodes from searoute marnet. Uncompressed newline-delimited JSON. Not partitioned.",
+    "prefix": "raw/reference/sea_lane_nodes/",
+    "projection": null,
+    "partition_keys": [],
+    "columns": [
+      {
+        "name": "schema_version",
+        "type": "int",
+        "comment": "Node from the searoute marnet graph. Field schema_version."
+      },
+      {
+        "name": "node_id",
+        "type": "string",
+        "comment": "Node from the searoute marnet graph. Field node_id."
+      },
+      {
+        "name": "longitude",
+        "type": "string",
+        "comment": "Node from the searoute marnet graph. Field longitude."
+      },
+      {
+        "name": "latitude",
+        "type": "string",
+        "comment": "Node from the searoute marnet graph. Field latitude."
+      }
+    ]
+  },
+  "raw_sea_lane_edges": {
+    "description": "Sea-lane graph edges with distance in nautical miles. Uncompressed newline-delimited JSON. Not partitioned.",
+    "prefix": "raw/reference/sea_lane_edges/",
+    "projection": null,
+    "partition_keys": [],
+    "columns": [
+      {
+        "name": "schema_version",
+        "type": "int",
+        "comment": "Undirected marnet edge with distance in nautical miles. Field schema_version."
+      },
+      {
+        "name": "from_node",
+        "type": "string",
+        "comment": "Undirected marnet edge with distance in nautical miles. Field from_node."
+      },
+      {
+        "name": "to_node",
+        "type": "string",
+        "comment": "Undirected marnet edge with distance in nautical miles. Field to_node."
+      },
+      {
+        "name": "distance_nm",
+        "type": "double",
+        "comment": "Undirected marnet edge with distance in nautical miles. Field distance_nm."
+      },
+      {
+        "name": "chokepoint",
+        "type": "string",
+        "comment": "Undirected marnet edge with distance in nautical miles. Field chokepoint."
+      }
+    ]
+  },
+  "raw_ais_positions": {
+    "description": "Hourly synthetic AIS pings. Uncompressed newline-delimited JSON under dt=YYYY-MM-DD/.",
+    "prefix": "raw/ais_positions/",
+    "projection": {
+      "column": "dt",
+      "format": "yyyy-MM-dd",
+      "range": "2026-01-01,NOW+1DAY",
+      "interval": "1",
+      "interval_unit": "DAYS",
+      "template_suffix": "dt=${dt}/"
+    },
+    "partition_keys": [
+      {
+        "name": "dt",
+        "type": "string",
+        "comment": "Operating day, yyyy-MM-dd, taken from the directory dt=YYYY-MM-DD. Not a field inside the JSON line. Projection type is date."
+      }
+    ],
+    "columns": [
+      {
+        "name": "schema_version",
+        "type": "int",
+        "comment": "Hourly synthetic ping. Field schema_version."
+      },
+      {
+        "name": "ping_id",
+        "type": "string",
+        "comment": "Hourly synthetic ping. Field ping_id."
+      },
+      {
+        "name": "occurred_at",
+        "type": "string",
+        "comment": "Hourly synthetic ping. Field occurred_at."
+      },
+      {
+        "name": "ship_id",
+        "type": "string",
+        "comment": "Hourly synthetic ping. Field ship_id."
+      },
+      {
+        "name": "latitude",
+        "type": "string",
+        "comment": "Hourly synthetic ping. Field latitude."
+      },
+      {
+        "name": "longitude",
+        "type": "string",
+        "comment": "Hourly synthetic ping. Field longitude."
+      },
+      {
+        "name": "speed_kn",
+        "type": "double",
+        "comment": "Hourly synthetic ping. Field speed_kn."
+      },
+      {
+        "name": "status",
+        "type": "string",
+        "comment": "Hourly synthetic ping. Field status."
+      },
+      {
+        "name": "fuel_t",
+        "type": "double",
+        "comment": "Hourly synthetic ping. Field fuel_t."
+      },
+      {
+        "name": "water_t",
+        "type": "double",
+        "comment": "Hourly synthetic ping. Field water_t."
+      },
+      {
+        "name": "food_t",
+        "type": "double",
+        "comment": "Hourly synthetic ping. Field food_t."
+      }
+    ]
+  },
+  "raw_voyage_events": {
+    "description": "Departures, refusals, diversions, and cleaning. Uncompressed newline-delimited JSON under dt=YYYY-MM-DD/.",
+    "prefix": "raw/voyage_events/",
+    "projection": {
+      "column": "dt",
+      "format": "yyyy-MM-dd",
+      "range": "2026-01-01,NOW+1DAY",
+      "interval": "1",
+      "interval_unit": "DAYS",
+      "template_suffix": "dt=${dt}/"
+    },
+    "partition_keys": [
+      {
+        "name": "dt",
+        "type": "string",
+        "comment": "Operating day, yyyy-MM-dd, taken from the directory dt=YYYY-MM-DD. Not a field inside the JSON line. Projection type is date."
+      }
+    ],
+    "columns": [
+      {
+        "name": "schema_version",
+        "type": "int",
+        "comment": "Departure, refusal, diversion, or cleaning. Field schema_version."
+      },
+      {
+        "name": "event_id",
+        "type": "string",
+        "comment": "Departure, refusal, diversion, or cleaning. Field event_id."
+      },
+      {
+        "name": "event_type",
+        "type": "string",
+        "comment": "Departure, refusal, diversion, or cleaning. Field event_type."
+      },
+      {
+        "name": "occurred_at",
+        "type": "string",
+        "comment": "Departure, refusal, diversion, or cleaning. Field occurred_at."
+      },
+      {
+        "name": "ship_id",
+        "type": "string",
+        "comment": "Departure, refusal, diversion, or cleaning. Field ship_id."
+      },
+      {
+        "name": "voyage_id",
+        "type": "string",
+        "comment": "Departure, refusal, diversion, or cleaning. Field voyage_id."
+      },
+      {
+        "name": "port_unlocode",
+        "type": "string",
+        "comment": "Departure, refusal, diversion, or cleaning. Field port_unlocode."
+      },
+      {
+        "name": "reason",
+        "type": "string",
+        "comment": "Departure, refusal, diversion, or cleaning. Field reason."
+      },
+      {
+        "name": "alternate_unlocode",
+        "type": "string",
+        "comment": "Departure, refusal, diversion, or cleaning. Field alternate_unlocode."
+      }
+    ]
+  },
+  "raw_port_calls": {
+    "description": "Port arrivals. Uncompressed newline-delimited JSON under dt=YYYY-MM-DD/.",
+    "prefix": "raw/port_calls/",
+    "projection": {
+      "column": "dt",
+      "format": "yyyy-MM-dd",
+      "range": "2026-01-01,NOW+1DAY",
+      "interval": "1",
+      "interval_unit": "DAYS",
+      "template_suffix": "dt=${dt}/"
+    },
+    "partition_keys": [
+      {
+        "name": "dt",
+        "type": "string",
+        "comment": "Operating day, yyyy-MM-dd, taken from the directory dt=YYYY-MM-DD. Not a field inside the JSON line. Projection type is date."
+      }
+    ],
+    "columns": [
+      {
+        "name": "schema_version",
+        "type": "int",
+        "comment": "Arrival at a port. Field schema_version."
+      },
+      {
+        "name": "call_id",
+        "type": "string",
+        "comment": "Arrival at a port. Field call_id."
+      },
+      {
+        "name": "occurred_at",
+        "type": "string",
+        "comment": "Arrival at a port. Field occurred_at."
+      },
+      {
+        "name": "ship_id",
+        "type": "string",
+        "comment": "Arrival at a port. Field ship_id."
+      },
+      {
+        "name": "voyage_id",
+        "type": "string",
+        "comment": "Arrival at a port. Field voyage_id."
+      },
+      {
+        "name": "port_unlocode",
+        "type": "string",
+        "comment": "Arrival at a port. Field port_unlocode."
+      },
+      {
+        "name": "intended_unlocode",
+        "type": "string",
+        "comment": "Arrival at a port. Field intended_unlocode."
+      },
+      {
+        "name": "call_type",
+        "type": "string",
+        "comment": "Arrival at a port. Field call_type."
+      }
+    ]
+  },
+  "raw_cargo_manifests": {
+    "description": "Cargo loaded for one voyage. Uncompressed newline-delimited JSON under dt=YYYY-MM-DD/.",
+    "prefix": "raw/cargo_manifests/",
+    "projection": {
+      "column": "dt",
+      "format": "yyyy-MM-dd",
+      "range": "2026-01-01,NOW+1DAY",
+      "interval": "1",
+      "interval_unit": "DAYS",
+      "template_suffix": "dt=${dt}/"
+    },
+    "partition_keys": [
+      {
+        "name": "dt",
+        "type": "string",
+        "comment": "Operating day, yyyy-MM-dd, taken from the directory dt=YYYY-MM-DD. Not a field inside the JSON line. Projection type is date."
+      }
+    ],
+    "columns": [
+      {
+        "name": "schema_version",
+        "type": "int",
+        "comment": "Cargo loaded for one voyage. Field schema_version."
+      },
+      {
+        "name": "manifest_id",
+        "type": "string",
+        "comment": "Cargo loaded for one voyage. Field manifest_id."
+      },
+      {
+        "name": "occurred_at",
+        "type": "string",
+        "comment": "Cargo loaded for one voyage. Field occurred_at."
+      },
+      {
+        "name": "ship_id",
+        "type": "string",
+        "comment": "Cargo loaded for one voyage. Field ship_id."
+      },
+      {
+        "name": "voyage_id",
+        "type": "string",
+        "comment": "Cargo loaded for one voyage. Field voyage_id."
+      },
+      {
+        "name": "cargo_type",
+        "type": "string",
+        "comment": "Cargo loaded for one voyage. Field cargo_type."
+      },
+      {
+        "name": "cargo_origin",
+        "type": "string",
+        "comment": "Cargo loaded for one voyage. Field cargo_origin."
+      },
+      {
+        "name": "tonnes",
+        "type": "double",
+        "comment": "Cargo loaded for one voyage. Field tonnes."
+      },
+      {
+        "name": "load_port",
+        "type": "string",
+        "comment": "Cargo loaded for one voyage. Field load_port."
+      },
+      {
+        "name": "discharge_port",
+        "type": "string",
+        "comment": "Cargo loaded for one voyage. Field discharge_port."
+      }
+    ]
+  },
+  "raw_bunkering": {
+    "description": "Fuel, water, and food taken in port. Uncompressed newline-delimited JSON under dt=YYYY-MM-DD/.",
+    "prefix": "raw/bunkering/",
+    "projection": {
+      "column": "dt",
+      "format": "yyyy-MM-dd",
+      "range": "2026-01-01,NOW+1DAY",
+      "interval": "1",
+      "interval_unit": "DAYS",
+      "template_suffix": "dt=${dt}/"
+    },
+    "partition_keys": [
+      {
+        "name": "dt",
+        "type": "string",
+        "comment": "Operating day, yyyy-MM-dd, taken from the directory dt=YYYY-MM-DD. Not a field inside the JSON line. Projection type is date."
+      }
+    ],
+    "columns": [
+      {
+        "name": "schema_version",
+        "type": "int",
+        "comment": "Fuel, water, and food taken in port. Field schema_version."
+      },
+      {
+        "name": "bunker_id",
+        "type": "string",
+        "comment": "Fuel, water, and food taken in port. Field bunker_id."
+      },
+      {
+        "name": "occurred_at",
+        "type": "string",
+        "comment": "Fuel, water, and food taken in port. Field occurred_at."
+      },
+      {
+        "name": "ship_id",
+        "type": "string",
+        "comment": "Fuel, water, and food taken in port. Field ship_id."
+      },
+      {
+        "name": "port_unlocode",
+        "type": "string",
+        "comment": "Fuel, water, and food taken in port. Field port_unlocode."
+      },
+      {
+        "name": "fuel_t",
+        "type": "double",
+        "comment": "Fuel, water, and food taken in port. Field fuel_t."
+      },
+      {
+        "name": "water_t",
+        "type": "double",
+        "comment": "Fuel, water, and food taken in port. Field water_t."
+      },
+      {
+        "name": "food_t",
+        "type": "double",
+        "comment": "Fuel, water, and food taken in port. Field food_t."
+      }
+    ]
+  },
+  "raw_incidents": {
+    "description": "Incidents that can divert a ship. Uncompressed newline-delimited JSON under dt=YYYY-MM-DD/.",
+    "prefix": "raw/incidents/",
+    "projection": {
+      "column": "dt",
+      "format": "yyyy-MM-dd",
+      "range": "2026-01-01,NOW+1DAY",
+      "interval": "1",
+      "interval_unit": "DAYS",
+      "template_suffix": "dt=${dt}/"
+    },
+    "partition_keys": [
+      {
+        "name": "dt",
+        "type": "string",
+        "comment": "Operating day, yyyy-MM-dd, taken from the directory dt=YYYY-MM-DD. Not a field inside the JSON line. Projection type is date."
+      }
+    ],
+    "columns": [
+      {
+        "name": "schema_version",
+        "type": "int",
+        "comment": "Random incident that can divert a ship. Field schema_version."
+      },
+      {
+        "name": "incident_id",
+        "type": "string",
+        "comment": "Random incident that can divert a ship. Field incident_id."
+      },
+      {
+        "name": "occurred_at",
+        "type": "string",
+        "comment": "Random incident that can divert a ship. Field occurred_at."
+      },
+      {
+        "name": "ship_id",
+        "type": "string",
+        "comment": "Random incident that can divert a ship. Field ship_id."
+      },
+      {
+        "name": "incident_type",
+        "type": "string",
+        "comment": "Random incident that can divert a ship. Field incident_type."
+      },
+      {
+        "name": "divert_unlocode",
+        "type": "string",
+        "comment": "Random incident that can divert a ship. Field divert_unlocode."
+      }
+    ]
+  },
+  "raw_weather_events": {
+    "description": "Synthetic weather near a port. Uncompressed newline-delimited JSON under dt=YYYY-MM-DD/.",
+    "prefix": "raw/weather_events/",
+    "projection": {
+      "column": "dt",
+      "format": "yyyy-MM-dd",
+      "range": "2026-01-01,NOW+1DAY",
+      "interval": "1",
+      "interval_unit": "DAYS",
+      "template_suffix": "dt=${dt}/"
+    },
+    "partition_keys": [
+      {
+        "name": "dt",
+        "type": "string",
+        "comment": "Operating day, yyyy-MM-dd, taken from the directory dt=YYYY-MM-DD. Not a field inside the JSON line. Projection type is date."
+      }
+    ],
+    "columns": [
+      {
+        "name": "schema_version",
+        "type": "int",
+        "comment": "Synthetic weather near a port. Field schema_version."
+      },
+      {
+        "name": "event_id",
+        "type": "string",
+        "comment": "Synthetic weather near a port. Field event_id."
+      },
+      {
+        "name": "event_type",
+        "type": "string",
+        "comment": "Synthetic weather near a port. Field event_type."
+      },
+      {
+        "name": "occurred_at",
+        "type": "string",
+        "comment": "Synthetic weather near a port. Field occurred_at."
+      },
+      {
+        "name": "region_port",
+        "type": "string",
+        "comment": "Synthetic weather near a port. Field region_port."
+      },
+      {
+        "name": "latitude",
+        "type": "string",
+        "comment": "Synthetic weather near a port. Field latitude."
+      },
+      {
+        "name": "longitude",
+        "type": "string",
+        "comment": "Synthetic weather near a port. Field longitude."
+      },
+      {
+        "name": "severity",
+        "type": "string",
+        "comment": "Synthetic weather near a port. Field severity."
+      }
+    ]
+  },
+  "raw_chokepoint_status": {
+    "description": "Daily chokepoint open or closed status. Uncompressed newline-delimited JSON under dt=YYYY-MM-DD/.",
+    "prefix": "raw/chokepoint_status/",
+    "projection": {
+      "column": "dt",
+      "format": "yyyy-MM-dd",
+      "range": "2026-01-01,NOW+1DAY",
+      "interval": "1",
+      "interval_unit": "DAYS",
+      "template_suffix": "dt=${dt}/"
+    },
+    "partition_keys": [
+      {
+        "name": "dt",
+        "type": "string",
+        "comment": "Operating day, yyyy-MM-dd, taken from the directory dt=YYYY-MM-DD. Not a field inside the JSON line. Projection type is date."
+      }
+    ],
+    "columns": [
+      {
+        "name": "schema_version",
+        "type": "int",
+        "comment": "Daily open or closed status. Field schema_version."
+      },
+      {
+        "name": "event_id",
+        "type": "string",
+        "comment": "Daily open or closed status. Field event_id."
+      },
+      {
+        "name": "chokepoint",
+        "type": "string",
+        "comment": "Daily open or closed status. Field chokepoint."
+      },
+      {
+        "name": "status",
+        "type": "string",
+        "comment": "Daily open or closed status. Field status."
+      },
+      {
+        "name": "occurred_at",
+        "type": "string",
+        "comment": "Daily open or closed status. Field occurred_at."
+      },
+      {
+        "name": "detour",
+        "type": "string",
+        "comment": "Daily open or closed status. Field detour."
+      }
+    ]
+  }
+}

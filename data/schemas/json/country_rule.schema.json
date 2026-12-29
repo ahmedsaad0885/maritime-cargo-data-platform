@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "country_rule.schema.json",
+  "title": "Country rule",
+  "description": "Effective-dated flag or cargo-origin ban. Simplified model, not legal advice.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "rule_id",
+    "rule_type",
+    "port_country",
+    "flag_country",
+    "cargo_origin",
+    "valid_from",
+    "valid_to",
+    "simplified_model",
+    "source_note"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "rule_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rule_type": {
+      "type": "string",
+      "enum": [
+        "flag_ban",
+        "cargo_origin_ban"
+      ]
+    },
+    "port_country": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "flag_country": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "cargo_origin": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "valid_from": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "valid_to": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "simplified_model": {
+      "type": "boolean"
+    },
+    "source_note": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

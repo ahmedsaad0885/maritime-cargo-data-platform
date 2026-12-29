@@ -1,0 +1,9 @@
+# Template. The committed terraform.tfvars in this directory is the real dev apply.
+aws_region  = "eu-north-1"
+environment = "dev"
+name_prefix = "ship-737334244495"
+
+enable_data_lake = true
+enable_analytics = true
+
+athena_bytes_scanned_cutoff_per_query = 5368709120

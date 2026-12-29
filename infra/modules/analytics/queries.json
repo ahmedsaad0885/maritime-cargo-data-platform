@@ -1,0 +1,6 @@
+{
+  "raw_ports_preview": "Preview curated ports. Reference tables are not partitioned.",
+  "raw_ais_positions_one_day": "Hourly AIS pings for one operating day. Always filter dt.",
+  "raw_voyage_events_one_day": "Voyage events for one operating day, including refusals and cleaning.",
+  "raw_chokepoint_status_one_day": "Chokepoint status for one operating day."
+}

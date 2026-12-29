@@ -1,0 +1,32 @@
+name: Pipeline tests
+
+on:
+  workflow_dispatch:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pipelines-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  maritime:
+    name: maritime generator
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install test dependencies
+        run: python3 -m pip install -e ".[dev]"
+
+      - name: Test reference data, routing, generator, and landing guards
+        run: python3 -m pytest pipelines/tests -q
+
+      - name: Generate the small preset
+        run: python3 -m pipelines.datasets maritime --scale small --seed 42 --all-days --output data/generated/maritime-small
